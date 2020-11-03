@@ -3,7 +3,7 @@
 文档逐步完善中。。。
 
 #### 设计器的使用
-- [如何在项目中使用](https://gitee.com/sscgh/avue-from-design/wikis/pages?sort_id=3061194&doc_id=1042614) [demo](http://)
+- [如何在项目中使用](https://gitee.com/sscgh/avue-from-design/wikis/如何在项目中使用) [demo](http://)
 - [如何自定义左侧字段显示](http://) [demo](http://)
 - [如何自定义顶部操作栏](http://) [demo](http://)
 - [如何在左侧使用自定义组件](http://) [demo](http://)
