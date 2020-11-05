@@ -4,7 +4,7 @@
 
 #### 设计器的使用
 - [如何在项目中使用](%E5%A6%82%E4%BD%95%E5%9C%A8%E9%A1%B9%E7%9B%AE%E4%B8%AD%E4%BD%BF%E7%94%A8?sort_id=3061194) [demo](http://)
-- [如何自定义顶部操作栏](https://gitee.com/sscgh/avue-from-design/wikis/%E5%A6%82%E4%BD%95%E8%87%AA%E5%AE%9A%E4%B9%89%E9%A1%B6%E9%83%A8%E6%93%8D%E4%BD%9C%E6%A0%8F?sort_id=3062865) [demo](http://)
+- [如何自定义顶部操作栏](%E5%A6%82%E4%BD%95%E8%87%AA%E5%AE%9A%E4%B9%89%E9%A1%B6%E9%83%A8%E6%93%8D%E4%BD%9C%E6%A0%8F?sort_id=3062865) [demo](http://)
 - [如何自定义左侧字段显示](http://) [demo](http://)
 - [如何在左侧使用自定义组件](http://) [demo](http://)
 
